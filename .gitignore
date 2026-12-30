@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+download/bi5_cache/
+download/github_m1_cache/

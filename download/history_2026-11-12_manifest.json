@@ -1,0 +1,30 @@
+{
+  "period": "2026-11-01 to 2026-12-30 UTC",
+  "source": "Dukascopy 1m BID/ASK candles",
+  "files": {
+    "download/xauusd-m5-bid-2026-11-01-2026-12-30.csv": {
+      "rows": 11232,
+      "first_utc": "2026-11-01 23:00:00+00:00",
+      "last_utc": "2026-12-29 23:55:00+00:00",
+      "sha256": "9900d91ac72279cc82fd0e7906edd07748910bafdc3b3b08bbb1b30995561947"
+    },
+    "download/xauusd-m15-bid-2026-11-01-2026-12-30.csv": {
+      "rows": 3744,
+      "first_utc": "2026-11-01 23:00:00+00:00",
+      "last_utc": "2026-12-29 23:45:00+00:00",
+      "sha256": "0b1044b975fe5fac3b9bea064417fadf4976b90d23750bf9eb9c4cd2bc9f852f"
+    },
+    "download/xauusd-m5-ask-2026-11-01-2026-12-30.csv": {
+      "rows": 11232,
+      "first_utc": "2026-11-01 23:00:00+00:00",
+      "last_utc": "2026-12-29 23:55:00+00:00",
+      "sha256": "97354e254a760d4a6d634cc1dd6c33f4a5f9b25dc88c0147f661e5b5b181accb"
+    },
+    "download/xauusd-m15-ask-2026-11-01-2026-12-30.csv": {
+      "rows": 3744,
+      "first_utc": "2026-11-01 23:00:00+00:00",
+      "last_utc": "2026-12-29 23:45:00+00:00",
+      "sha256": "9e786af110acf6f324c289bffd0c2757e014a527558e05b9a2655308b943addf"
+    }
+  }
+}
