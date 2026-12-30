@@ -93,14 +93,26 @@ def find_pivots(h, l, left=3, right=3):
     return ph, pl
 
 
-def prepare(tf: str, end_bar=None):
-    bid = pd.read_csv(f"download/xauusd-{tf}-bid-2026-01-01-2026-11-01.csv")
-    ask = pd.read_csv(f"download/xauusd-{tf}-ask-2026-01-01-2026-11-01.csv")
+def prepare(tf: str, end_bar=None, bid_path=None, ask_path=None, start=None, end=None):
+    if bid_path is None:
+        bid_path = f"download/xauusd-{tf}-bid-2026-01-01-2026-11-01.csv"
+    if ask_path is None:
+        ask_path = f"download/xauusd-{tf}-ask-2026-01-01-2026-11-01.csv"
+    bid = pd.read_csv(bid_path)
+    ask = pd.read_csv(ask_path)
     if end_bar is not None:
         bid = bid.iloc[:end_bar].copy()
         ask = ask.iloc[:end_bar].copy()
     for d in (bid, ask):
         d["timestamp"] = pd.to_datetime(d["timestamp"], unit="ms", utc=True)
+    if start is not None:
+        start_ts = pd.Timestamp(start, tz="UTC") if pd.Timestamp(start).tz is None else pd.Timestamp(start)
+        bid = bid[bid["timestamp"] >= start_ts].copy()
+        ask = ask[ask["timestamp"] >= start_ts].copy()
+    if end is not None:
+        end_ts = pd.Timestamp(end, tz="UTC") if pd.Timestamp(end).tz is None else pd.Timestamp(end)
+        bid = bid[bid["timestamp"] < end_ts].copy()
+        ask = ask[ask["timestamp"] < end_ts].copy()
     m = bid.merge(ask, on="timestamp", suffixes=("_b", "_a"))
     df = pd.DataFrame({"timestamp": m["timestamp"]})
     for col in ["open", "high", "low", "close"]:
@@ -108,6 +120,7 @@ def prepare(tf: str, end_bar=None):
         df[f"a_{col}"] = m[f"{col}_a"].astype(float)
         df[col] = (df[f"b_{col}"] + df[f"a_{col}"]) / 2.0
     df["volume"] = m["volume_b"].astype(float)
+    df = df.reset_index(drop=True)
     df["atr"] = pine_atr(df["high"].to_numpy(), df["low"].to_numpy(), df["close"].to_numpy(), ATR_LEN)
     ph, pl = find_pivots(df["high"].to_numpy(), df["low"].to_numpy(), SWING_L, SWING_R)
     df["piv_high"] = ph

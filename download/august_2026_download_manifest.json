@@ -1,0 +1,78 @@
+{
+  "instrument": "XAUUSD",
+  "period": "2026-08-01 to 2026-09-01 UTC",
+  "source": "Dukascopy datafeed 1-minute candles (BID and ASK)",
+  "urls": [
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/01/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/02/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/03/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/04/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/05/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/06/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/07/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/08/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/09/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/10/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/11/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/12/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/13/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/14/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/15/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/16/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/17/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/18/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/19/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/20/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/21/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/22/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/23/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/24/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/25/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/26/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/27/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/28/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/29/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/30/{BID,ASK}_candles_min_1.bi5",
+    "http://datafeed.66proxymity88.net/datafeed/XAUUSD/2026/07/31/{BID,ASK}_candles_min_1.bi5"
+  ],
+  "days": {
+    "bid": {
+      "m1_rows": 29100,
+      "first_ts": 1785708000000,
+      "last_ts": 1788220740000,
+      "m5": {
+        "file": "download/xauusd-m5-bid-2026-08-01-2026-09-01.csv",
+        "rows": 5820,
+        "first_utc": "2026-08-02 22:00:00+00:00",
+        "last_utc": "2026-08-31 23:55:00+00:00",
+        "sha256": "5e6c1ba6dee7c0a205b7dfac103f65d80942f006f73ab8634b8391f20bc95cd5"
+      },
+      "m15": {
+        "file": "download/xauusd-m15-bid-2026-08-01-2026-09-01.csv",
+        "rows": 1940,
+        "first_utc": "2026-08-02 22:00:00+00:00",
+        "last_utc": "2026-08-31 23:45:00+00:00",
+        "sha256": "cde0f1363f60d7e2cc22ea98324075ae0253e3af373ca7158a5e9dcc92203456"
+      }
+    },
+    "ask": {
+      "m1_rows": 29100,
+      "first_ts": 1785708000000,
+      "last_ts": 1788220740000,
+      "m5": {
+        "file": "download/xauusd-m5-ask-2026-08-01-2026-09-01.csv",
+        "rows": 5820,
+        "first_utc": "2026-08-02 22:00:00+00:00",
+        "last_utc": "2026-08-31 23:55:00+00:00",
+        "sha256": "84ecfbfed70b8cb2ed4826ae4070540b5da9fc4ddf2452fd9b5cef74faf58973"
+      },
+      "m15": {
+        "file": "download/xauusd-m15-ask-2026-08-01-2026-09-01.csv",
+        "rows": 1940,
+        "first_utc": "2026-08-02 22:00:00+00:00",
+        "last_utc": "2026-08-31 23:45:00+00:00",
+        "sha256": "7915f5c2cc07372ef011fc822aa6a4167e6f153820f189a7ff02937e7a465e96"
+      }
+    }
+  }
+}
