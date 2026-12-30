@@ -1,0 +1,901 @@
+[
+  {
+    "group": "ablation",
+    "name": "baseline_disp1.5_fvg",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5"
+    },
+    "overall": {
+      "trades": 835,
+      "win_rate_pct": 37.96,
+      "net": 368.15,
+      "profit_factor": 1.183,
+      "max_drawdown_pct": 24.48
+    },
+    "is": {
+      "trades": 573,
+      "win_rate_pct": 38.05,
+      "net": 359.88,
+      "profit_factor": 1.234,
+      "max_drawdown_pct": 24.48
+    },
+    "oos": {
+      "trades": 262,
+      "win_rate_pct": 37.79,
+      "net": 8.27,
+      "profit_factor": 1.018,
+      "max_drawdown_pct": 46.96
+    }
+  },
+  {
+    "group": "ablation",
+    "name": "no_fvg",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "require_fvg": "False"
+    },
+    "overall": {
+      "trades": 1359,
+      "win_rate_pct": 38.04,
+      "net": 418.65,
+      "profit_factor": 1.12,
+      "max_drawdown_pct": 41.99
+    },
+    "is": {
+      "trades": 932,
+      "win_rate_pct": 38.3,
+      "net": 425.28,
+      "profit_factor": 1.159,
+      "max_drawdown_pct": 41.99
+    },
+    "oos": {
+      "trades": 427,
+      "win_rate_pct": 37.47,
+      "net": -6.63,
+      "profit_factor": 0.992,
+      "max_drawdown_pct": 51.8
+    }
+  },
+  {
+    "group": "ablation",
+    "name": "no_displacement",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "require_disp": "False"
+    },
+    "overall": {
+      "trades": 987,
+      "win_rate_pct": 37.69,
+      "net": 272.48,
+      "profit_factor": 1.115,
+      "max_drawdown_pct": 35.83
+    },
+    "is": {
+      "trades": 684,
+      "win_rate_pct": 37.13,
+      "net": 244.13,
+      "profit_factor": 1.132,
+      "max_drawdown_pct": 35.83
+    },
+    "oos": {
+      "trades": 303,
+      "win_rate_pct": 38.94,
+      "net": 28.35,
+      "profit_factor": 1.054,
+      "max_drawdown_pct": 44.4
+    }
+  },
+  {
+    "group": "ablation",
+    "name": "raw_ob_no_filters",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "require_fvg": "False",
+      "require_disp": "False"
+    },
+    "overall": {
+      "trades": 2000,
+      "win_rate_pct": 37.1,
+      "net": 353.64,
+      "profit_factor": 1.07,
+      "max_drawdown_pct": 43.5
+    },
+    "is": {
+      "trades": 1391,
+      "win_rate_pct": 37.31,
+      "net": 428.11,
+      "profit_factor": 1.11,
+      "max_drawdown_pct": 43.5
+    },
+    "oos": {
+      "trades": 609,
+      "win_rate_pct": 36.62,
+      "net": -74.47,
+      "profit_factor": 0.937,
+      "max_drawdown_pct": 73.68
+    }
+  },
+  {
+    "group": "ablation",
+    "name": "include_offset1_ob",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_min_offset": "1"
+    },
+    "overall": {
+      "trades": 761,
+      "win_rate_pct": 39.16,
+      "net": 351.41,
+      "profit_factor": 1.196,
+      "max_drawdown_pct": 24.46
+    },
+    "is": {
+      "trades": 521,
+      "win_rate_pct": 39.16,
+      "net": 331.09,
+      "profit_factor": 1.242,
+      "max_drawdown_pct": 24.46
+    },
+    "oos": {
+      "trades": 240,
+      "win_rate_pct": 39.17,
+      "net": 20.32,
+      "profit_factor": 1.048,
+      "max_drawdown_pct": 38.78
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_1.0",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "disp_mult": "1.0"
+    },
+    "overall": {
+      "trades": 960,
+      "win_rate_pct": 37.71,
+      "net": 303.57,
+      "profit_factor": 1.132,
+      "max_drawdown_pct": 29.79
+    },
+    "is": {
+      "trades": 662,
+      "win_rate_pct": 37.46,
+      "net": 288.79,
+      "profit_factor": 1.161,
+      "max_drawdown_pct": 29.79
+    },
+    "oos": {
+      "trades": 298,
+      "win_rate_pct": 38.26,
+      "net": 14.77,
+      "profit_factor": 1.029,
+      "max_drawdown_pct": 46.14
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_2.5",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "disp_mult": "2.5"
+    },
+    "overall": {
+      "trades": 420,
+      "win_rate_pct": 36.43,
+      "net": 107.01,
+      "profit_factor": 1.104,
+      "max_drawdown_pct": 29.93
+    },
+    "is": {
+      "trades": 292,
+      "win_rate_pct": 35.62,
+      "net": 113.92,
+      "profit_factor": 1.145,
+      "max_drawdown_pct": 19.23
+    },
+    "oos": {
+      "trades": 128,
+      "win_rate_pct": 38.28,
+      "net": -6.91,
+      "profit_factor": 0.971,
+      "max_drawdown_pct": 33.2
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_1.0",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "min_rr": "1.0"
+    },
+    "overall": {
+      "trades": 841,
+      "win_rate_pct": 47.09,
+      "net": 470.59,
+      "profit_factor": 1.282,
+      "max_drawdown_pct": 36.89
+    },
+    "is": {
+      "trades": 577,
+      "win_rate_pct": 46.97,
+      "net": 403.31,
+      "profit_factor": 1.312,
+      "max_drawdown_pct": 36.89
+    },
+    "oos": {
+      "trades": 264,
+      "win_rate_pct": 47.35,
+      "net": 67.28,
+      "profit_factor": 1.178,
+      "max_drawdown_pct": 19.01
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_2.5",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "min_rr": "2.5"
+    },
+    "overall": {
+      "trades": 823,
+      "win_rate_pct": 24.18,
+      "net": -249.37,
+      "profit_factor": 0.899,
+      "max_drawdown_pct": 132.33
+    },
+    "is": {
+      "trades": 565,
+      "win_rate_pct": 25.31,
+      "net": -100.74,
+      "profit_factor": 0.947,
+      "max_drawdown_pct": 68.29
+    },
+    "oos": {
+      "trades": 258,
+      "win_rate_pct": 21.71,
+      "net": -148.64,
+      "profit_factor": 0.741,
+      "max_drawdown_pct": 92.06
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_4",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_search_back": "4"
+    },
+    "overall": {
+      "trades": 702,
+      "win_rate_pct": 37.46,
+      "net": 239.41,
+      "profit_factor": 1.139,
+      "max_drawdown_pct": 40.83
+    },
+    "is": {
+      "trades": 484,
+      "win_rate_pct": 37.81,
+      "net": 241.83,
+      "profit_factor": 1.182,
+      "max_drawdown_pct": 40.83
+    },
+    "oos": {
+      "trades": 218,
+      "win_rate_pct": 36.7,
+      "net": -2.43,
+      "profit_factor": 0.994,
+      "max_drawdown_pct": 43.4
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_8",
+    "config": {
+      "context": "all",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_search_back": "8"
+    },
+    "overall": {
+      "trades": 848,
+      "win_rate_pct": 37.97,
+      "net": 379.54,
+      "profit_factor": 1.187,
+      "max_drawdown_pct": 23.75
+    },
+    "is": {
+      "trades": 578,
+      "win_rate_pct": 38.24,
+      "net": 368.56,
+      "profit_factor": 1.238,
+      "max_drawdown_pct": 23.75
+    },
+    "oos": {
+      "trades": 270,
+      "win_rate_pct": 37.41,
+      "net": 10.97,
+      "profit_factor": 1.023,
+      "max_drawdown_pct": 49.73
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_1.0",
+    "config": {
+      "context": "sweep",
+      "target": "all_swings",
+      "tf": "m5",
+      "disp_mult": "1.0"
+    },
+    "overall": {
+      "trades": 113,
+      "win_rate_pct": 45.13,
+      "net": 152.55,
+      "profit_factor": 1.607,
+      "max_drawdown_pct": 12.64
+    },
+    "is": {
+      "trades": 80,
+      "win_rate_pct": 46.25,
+      "net": 136.63,
+      "profit_factor": 1.751,
+      "max_drawdown_pct": 12.51
+    },
+    "oos": {
+      "trades": 33,
+      "win_rate_pct": 42.42,
+      "net": 15.92,
+      "profit_factor": 1.23,
+      "max_drawdown_pct": 20.3
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_2.5",
+    "config": {
+      "context": "sweep",
+      "target": "all_swings",
+      "tf": "m5",
+      "disp_mult": "2.5"
+    },
+    "overall": {
+      "trades": 60,
+      "win_rate_pct": 43.33,
+      "net": 62.43,
+      "profit_factor": 1.455,
+      "max_drawdown_pct": 16.65
+    },
+    "is": {
+      "trades": 41,
+      "win_rate_pct": 43.9,
+      "net": 50.12,
+      "profit_factor": 1.52,
+      "max_drawdown_pct": 16.65
+    },
+    "oos": {
+      "trades": 19,
+      "win_rate_pct": 42.11,
+      "net": 12.3,
+      "profit_factor": 1.301,
+      "max_drawdown_pct": 11.18
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_1.0",
+    "config": {
+      "context": "sweep",
+      "target": "all_swings",
+      "tf": "m5",
+      "min_rr": "1.0"
+    },
+    "overall": {
+      "trades": 101,
+      "win_rate_pct": 53.47,
+      "net": 158.21,
+      "profit_factor": 1.977,
+      "max_drawdown_pct": 9.76
+    },
+    "is": {
+      "trades": 70,
+      "win_rate_pct": 52.86,
+      "net": 107.21,
+      "profit_factor": 1.843,
+      "max_drawdown_pct": 9.76
+    },
+    "oos": {
+      "trades": 31,
+      "win_rate_pct": 54.84,
+      "net": 51.0,
+      "profit_factor": 2.472,
+      "max_drawdown_pct": 2.88
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_2.5",
+    "config": {
+      "context": "sweep",
+      "target": "all_swings",
+      "tf": "m5",
+      "min_rr": "2.5"
+    },
+    "overall": {
+      "trades": 101,
+      "win_rate_pct": 28.71,
+      "net": 72.17,
+      "profit_factor": 1.252,
+      "max_drawdown_pct": 19.28
+    },
+    "is": {
+      "trades": 70,
+      "win_rate_pct": 31.43,
+      "net": 81.33,
+      "profit_factor": 1.39,
+      "max_drawdown_pct": 15.96
+    },
+    "oos": {
+      "trades": 31,
+      "win_rate_pct": 22.58,
+      "net": -9.16,
+      "profit_factor": 0.882,
+      "max_drawdown_pct": 26.31
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_4",
+    "config": {
+      "context": "sweep",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_search_back": "4"
+    },
+    "overall": {
+      "trades": 89,
+      "win_rate_pct": 42.7,
+      "net": 130.37,
+      "profit_factor": 1.675,
+      "max_drawdown_pct": 17.49
+    },
+    "is": {
+      "trades": 61,
+      "win_rate_pct": 47.54,
+      "net": 134.41,
+      "profit_factor": 2.06,
+      "max_drawdown_pct": 17.49
+    },
+    "oos": {
+      "trades": 28,
+      "win_rate_pct": 32.14,
+      "net": -4.04,
+      "profit_factor": 0.939,
+      "max_drawdown_pct": 20.81
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_8",
+    "config": {
+      "context": "sweep",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_search_back": "8"
+    },
+    "overall": {
+      "trades": 102,
+      "win_rate_pct": 43.14,
+      "net": 131.68,
+      "profit_factor": 1.585,
+      "max_drawdown_pct": 17.93
+    },
+    "is": {
+      "trades": 70,
+      "win_rate_pct": 44.29,
+      "net": 114.29,
+      "profit_factor": 1.719,
+      "max_drawdown_pct": 17.93
+    },
+    "oos": {
+      "trades": 32,
+      "win_rate_pct": 40.62,
+      "net": 17.4,
+      "profit_factor": 1.262,
+      "max_drawdown_pct": 20.52
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_1.0",
+    "config": {
+      "context": "none",
+      "target": "all_swings",
+      "tf": "m5",
+      "disp_mult": "1.0"
+    },
+    "overall": {
+      "trades": 746,
+      "win_rate_pct": 36.46,
+      "net": 202.04,
+      "profit_factor": 1.121,
+      "max_drawdown_pct": 23.97
+    },
+    "is": {
+      "trades": 509,
+      "win_rate_pct": 36.15,
+      "net": 197.8,
+      "profit_factor": 1.153,
+      "max_drawdown_pct": 20.48
+    },
+    "oos": {
+      "trades": 237,
+      "win_rate_pct": 37.13,
+      "net": 4.24,
+      "profit_factor": 1.011,
+      "max_drawdown_pct": 27.53
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_2.5",
+    "config": {
+      "context": "none",
+      "target": "all_swings",
+      "tf": "m5",
+      "disp_mult": "2.5"
+    },
+    "overall": {
+      "trades": 300,
+      "win_rate_pct": 35.33,
+      "net": 97.87,
+      "profit_factor": 1.144,
+      "max_drawdown_pct": 25.13
+    },
+    "is": {
+      "trades": 208,
+      "win_rate_pct": 34.62,
+      "net": 112.67,
+      "profit_factor": 1.216,
+      "max_drawdown_pct": 15.26
+    },
+    "oos": {
+      "trades": 92,
+      "win_rate_pct": 36.96,
+      "net": -14.8,
+      "profit_factor": 0.907,
+      "max_drawdown_pct": 22.52
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_1.0",
+    "config": {
+      "context": "none",
+      "target": "all_swings",
+      "tf": "m5",
+      "min_rr": "1.0"
+    },
+    "overall": {
+      "trades": 636,
+      "win_rate_pct": 44.97,
+      "net": 281.09,
+      "profit_factor": 1.237,
+      "max_drawdown_pct": 22.16
+    },
+    "is": {
+      "trades": 432,
+      "win_rate_pct": 45.6,
+      "net": 299.26,
+      "profit_factor": 1.335,
+      "max_drawdown_pct": 22.16
+    },
+    "oos": {
+      "trades": 204,
+      "win_rate_pct": 43.63,
+      "net": -18.18,
+      "profit_factor": 0.938,
+      "max_drawdown_pct": 25.73
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_2.5",
+    "config": {
+      "context": "none",
+      "target": "all_swings",
+      "tf": "m5",
+      "min_rr": "2.5"
+    },
+    "overall": {
+      "trades": 625,
+      "win_rate_pct": 22.4,
+      "net": -290.32,
+      "profit_factor": 0.838,
+      "max_drawdown_pct": 140.8
+    },
+    "is": {
+      "trades": 423,
+      "win_rate_pct": 23.4,
+      "net": -151.27,
+      "profit_factor": 0.889,
+      "max_drawdown_pct": 81.56
+    },
+    "oos": {
+      "trades": 202,
+      "win_rate_pct": 20.3,
+      "net": -139.06,
+      "profit_factor": 0.668,
+      "max_drawdown_pct": 79.31
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_4",
+    "config": {
+      "context": "none",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_search_back": "4"
+    },
+    "overall": {
+      "trades": 527,
+      "win_rate_pct": 36.81,
+      "net": 138.59,
+      "profit_factor": 1.115,
+      "max_drawdown_pct": 41.25
+    },
+    "is": {
+      "trades": 361,
+      "win_rate_pct": 36.84,
+      "net": 140.47,
+      "profit_factor": 1.15,
+      "max_drawdown_pct": 41.25
+    },
+    "oos": {
+      "trades": 166,
+      "win_rate_pct": 36.75,
+      "net": -1.87,
+      "profit_factor": 0.993,
+      "max_drawdown_pct": 31.93
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_8",
+    "config": {
+      "context": "none",
+      "target": "all_swings",
+      "tf": "m5",
+      "ob_search_back": "8"
+    },
+    "overall": {
+      "trades": 647,
+      "win_rate_pct": 37.09,
+      "net": 274.08,
+      "profit_factor": 1.19,
+      "max_drawdown_pct": 20.28
+    },
+    "is": {
+      "trades": 436,
+      "win_rate_pct": 37.39,
+      "net": 273.05,
+      "profit_factor": 1.249,
+      "max_drawdown_pct": 20.28
+    },
+    "oos": {
+      "trades": 211,
+      "win_rate_pct": 36.49,
+      "net": 1.03,
+      "profit_factor": 1.003,
+      "max_drawdown_pct": 32.2
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_1.0",
+    "config": {
+      "context": "all",
+      "target": "untapped",
+      "tf": "m5",
+      "disp_mult": "1.0"
+    },
+    "overall": {
+      "trades": 928,
+      "win_rate_pct": 15.09,
+      "net": -481.74,
+      "profit_factor": 0.838,
+      "max_drawdown_pct": 185.31
+    },
+    "is": {
+      "trades": 635,
+      "win_rate_pct": 15.59,
+      "net": -284.83,
+      "profit_factor": 0.875,
+      "max_drawdown_pct": 122.22
+    },
+    "oos": {
+      "trades": 293,
+      "win_rate_pct": 13.99,
+      "net": -196.9,
+      "profit_factor": 0.715,
+      "max_drawdown_pct": 121.87
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "disp_mult_2.5",
+    "config": {
+      "context": "all",
+      "target": "untapped",
+      "tf": "m5",
+      "disp_mult": "2.5"
+    },
+    "overall": {
+      "trades": 411,
+      "win_rate_pct": 14.36,
+      "net": -329.17,
+      "profit_factor": 0.758,
+      "max_drawdown_pct": 155.62
+    },
+    "is": {
+      "trades": 284,
+      "win_rate_pct": 14.79,
+      "net": -233.88,
+      "profit_factor": 0.774,
+      "max_drawdown_pct": 111.55
+    },
+    "oos": {
+      "trades": 127,
+      "win_rate_pct": 13.39,
+      "net": -95.29,
+      "profit_factor": 0.708,
+      "max_drawdown_pct": 69.27
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_1.0",
+    "config": {
+      "context": "all",
+      "target": "untapped",
+      "tf": "m5",
+      "min_rr": "1.0"
+    },
+    "overall": {
+      "trades": 807,
+      "win_rate_pct": 15.12,
+      "net": -347.82,
+      "profit_factor": 0.868,
+      "max_drawdown_pct": 139.67
+    },
+    "is": {
+      "trades": 549,
+      "win_rate_pct": 16.39,
+      "net": -99.09,
+      "profit_factor": 0.95,
+      "max_drawdown_pct": 78.83
+    },
+    "oos": {
+      "trades": 258,
+      "win_rate_pct": 12.4,
+      "net": -248.73,
+      "profit_factor": 0.606,
+      "max_drawdown_pct": 138.57
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "min_rr_2.5",
+    "config": {
+      "context": "all",
+      "target": "untapped",
+      "tf": "m5",
+      "min_rr": "2.5"
+    },
+    "overall": {
+      "trades": 805,
+      "win_rate_pct": 14.78,
+      "net": -304.75,
+      "profit_factor": 0.883,
+      "max_drawdown_pct": 128.5
+    },
+    "is": {
+      "trades": 548,
+      "win_rate_pct": 15.88,
+      "net": -69.07,
+      "profit_factor": 0.965,
+      "max_drawdown_pct": 73.69
+    },
+    "oos": {
+      "trades": 257,
+      "win_rate_pct": 12.45,
+      "net": -235.68,
+      "profit_factor": 0.626,
+      "max_drawdown_pct": 131.18
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_4",
+    "config": {
+      "context": "all",
+      "target": "untapped",
+      "tf": "m5",
+      "ob_search_back": "4"
+    },
+    "overall": {
+      "trades": 680,
+      "win_rate_pct": 15.15,
+      "net": -309.56,
+      "profit_factor": 0.86,
+      "max_drawdown_pct": 134.62
+    },
+    "is": {
+      "trades": 466,
+      "win_rate_pct": 16.95,
+      "net": -85.87,
+      "profit_factor": 0.949,
+      "max_drawdown_pct": 74.9
+    },
+    "oos": {
+      "trades": 214,
+      "win_rate_pct": 11.21,
+      "net": -223.69,
+      "profit_factor": 0.581,
+      "max_drawdown_pct": 132.85
+    }
+  },
+  {
+    "group": "sensitivity",
+    "name": "ob_back_8",
+    "config": {
+      "context": "all",
+      "target": "untapped",
+      "tf": "m5",
+      "ob_search_back": "8"
+    },
+    "overall": {
+      "trades": 818,
+      "win_rate_pct": 14.91,
+      "net": -337.81,
+      "profit_factor": 0.872,
+      "max_drawdown_pct": 136.08
+    },
+    "is": {
+      "trades": 552,
+      "win_rate_pct": 16.12,
+      "net": -84.26,
+      "profit_factor": 0.957,
+      "max_drawdown_pct": 76.65
+    },
+    "oos": {
+      "trades": 266,
+      "win_rate_pct": 12.41,
+      "net": -253.55,
+      "profit_factor": 0.611,
+      "max_drawdown_pct": 140.66
+    }
+  }
+]
